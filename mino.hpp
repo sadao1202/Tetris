@@ -1,0 +1,27 @@
+#pragma once
+
+#define MINO_WIDTH 4
+#define MINO_HEIGHT 4
+#define FIELD_WIDTH 12
+#define FIELD_HEIGHT 22
+
+char field[FIELD_HEIGHT][FIELD_WIDTH];
+
+enum MinoType {
+	MINO_TYPE_I,
+	MINO_TYPE_O,
+	MINO_TYPE_S,
+	MINO_TYPE_Z,
+	MINO_TYPE_J,
+	MINO_TYPE_L,
+	MINO_TYPE_T,
+	MINO_TYPE_MAX
+};
+
+enum MinoAngle{
+	MINO_ANGLE_0,
+	MINO_ANGLE_90,
+	MINO_ANGLE_180,
+	MINO_ANGLE_270,
+	MINO_ANGLE_MAX
+};
